@@ -22,7 +22,7 @@
     <!-- Brand Logo -->
     <a href="{{ route('dashboard') }}" class="brand-link">
         <img src="{{ asset('assets/img/logoft.png') }}" alt="Logo" class="brand-image img-circle elevation-3">
-        <span class="brand-text font-weight-light text-white">Sepatan UMKM</span>
+        <span class="brand-text font-weight-light text-white">Tanah Tinggi UMKM</span>
     </a>
 
     <!-- Sidebar -->

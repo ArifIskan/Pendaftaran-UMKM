@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile UMKM Sepatan</title>
+    <title>Profile UMKM Tanah Tinggi</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
@@ -148,7 +148,7 @@
         <!-- Logo & Brand -->
         <a class="navbar-brand fw-bold d-flex align-items-center gap-2" href="{{route('/')}}">
             <img src="{{ asset('assets/img/logoft.png') }}" alt="Logo UMKM Sepatan" class="rounded-circle" style="width: 32px; height: 32px; object-fit: cover;">
-            <span class="d-none d-md-inline">UMKM Sepatan</span>
+            <span class="d-none d-md-inline">UMKM Tanah Tinggi</span>
         </a>
 
         <!-- Toggle Button -->
@@ -198,7 +198,7 @@
 <!-- Hero Section -->
 <section class="hero">
     <div class="content text-white text-center animate__animated animate__fadeIn">
-        <h1 class="animate__animated animate__fadeInDown">UMKM Sepatan Kabupaten Tangerang</h1>
+        <h1 class="animate__animated animate__fadeInDown">UMKM Tanah Tinggi Kota Tangerang</h1>
         <p class="lead animate__animated animate__fadeInUp">Pusat Informasi dan Pelayanan Izin Usaha Mikro dan Kecil</p>
     </div>
 </section>
@@ -215,7 +215,7 @@
             <div class="col-md-6 text-md-start text-center animate__animated animate__fadeInRight">
                 <h2 class="fw-bold text-primary mb-4">Tentang Kami</h2>
                 <p class="lead text-muted mb-3">
-                    <strong>UMKM Sepatan Tangerang</strong> hadir sebagai mitra strategis bagi pelaku usaha kecil dan menengah di wilayah Sepatan dan sekitarnya.
+                    <strong>UMKM Tanah Tinggi Tangerang</strong> hadir sebagai mitra strategis bagi pelaku usaha kecil dan menengah di wilayah Tanah Tinggi dan sekitarnya.
                 </p>
                 <p class="text-muted">
                     Kami membantu pelaku UMKM dalam pengurusan <strong>perizinan usaha</strong>, memberikan <strong>akses informasi</strong> untuk pengembangan bisnis, dan menyediakan <strong>pendampingan profesional</strong> agar usaha mereka semakin maju, mandiri, dan berdaya saing tinggi.
@@ -280,9 +280,9 @@
                                 <li><i class="fas fa-briefcase me-2 text-secondary"></i><strong>Jenis:</strong> {{ $umkm->jenis_usaha }}</li>
                                 <li><i class="fas fa-map-marker-alt me-2 text-secondary"></i><strong>Alamat:</strong> {{ $umkm->alamat_umkm }}</li>
                                 <li><i class="fas fa-map-pin me-2 text-secondary"></i><strong>Kelurahan:</strong> {{ $umkm->kelurahan }}</li>
-                                <li><i class="fas fa-map me-2 text-secondary"></i><strong>Kecamatan:</strong> {{ $umkm->kecamatan }}</li>
-                                <li><i class="fas fa-city me-2 text-secondary"></i><strong>Kabupaten:</strong> {{ $umkm->kabupaten }}</li>
-                                <li><i class="fas fa-flag me-2 text-secondary"></i><strong>Provinsi:</strong> {{ $umkm->provinsi }}</li>
+                                {{-- <li><i class="fas fa-map me-2 text-secondary"></i><strong>Kecamatan:</strong> {{ $umkm->kecamatan }}</li>
+                                <li><i class="fas fa-city me-2 text-secondary"></i><strong>Kota:</strong> {{ $umkm->kota }}</li>
+                                <li><i class="fas fa-flag me-2 text-secondary"></i><strong>Provinsi:</strong> {{ $umkm->provinsi }}</li> --}}
                             </ul>
                             <div class="d-grid gap-2 mt-4">
                                 <!-- Button to trigger modal -->
@@ -314,7 +314,7 @@
                             <li><i class="fas fa-map-marker-alt me-2 text-success"></i><strong>Alamat:</strong> {{ $umkm->alamat_umkm }}</li>
                             <li><i class="fas fa-map-pin me-2 text-info"></i><strong>Kelurahan:</strong> {{ $umkm->kelurahan }}</li>
                             <li><i class="fas fa-map me-2 text-danger"></i><strong>Kecamatan:</strong> {{ $umkm->kecamatan }}</li>
-                            <li><i class="fas fa-city me-2 text-primary"></i><strong>Kabupaten:</strong> {{ $umkm->kabupaten }}</li>
+                            <li><i class="fas fa-city me-2 text-primary"></i><strong>Kota:</strong> {{ $umkm->kabupaten }}</li>
                             <li><i class="fas fa-flag me-2 text-secondary"></i><strong>Provinsi:</strong> {{ $umkm->provinsi }}</li>
                         </ul>
                     </div>
@@ -382,9 +382,9 @@
         <h2 class="section-title text-center animate__animated animate__fadeInDown mb-4">Hubungi Kami</h2>
         <div class="row justify-content-center">
             <div class="col-md-6 text-center">
-                <p><i class="fas fa-envelope me-2 text-warning"></i>Email: <a href="mailto:umkmsepatan@tangerangkab.go.id" class="text-warning text-decoration-none">umkmsepatan@tangerangkab.go.id</a></p>
+                <p><i class="fas fa-envelope me-2 text-warning"></i>Email: <a href="mailto:umkmtanahtinggi@tangkot.go.id" class="text-warning text-decoration-none">umkmtanahtinggi@tangkot.go.id</a></p>
                 <p><i class="fas fa-phone me-2 text-warning"></i>Telp: (021) 1234567</p>
-                <p><i class="fas fa-map-marker-alt me-2 text-warning"></i>Alamat: Kantor Kecamatan Sepatan, Jl. Raya Mauk KM.10, Kabupaten Tangerang</p>
+                <p><i class="fas fa-map-marker-alt me-2 text-warning"></i>Alamat: Kantor Kelurahan TanahTinggi, Jl. Meteorologi, RT 005/RW 03, Tanah Tinggi ,Kec. Tangerang Kota Tangerang, Banten 15119</p>
             </div>
         </div>
     </div>
@@ -393,8 +393,8 @@
 
 <!-- Footer -->
 <footer class="footer text-center py-3 bg-dark border-top mt-0">
-    <small class=" d-block">&copy; 2025 UMKM Sepatan. All Rights Reserved.</small>
-    <small class="">Designed with ❤️ by <a href="#" class="text-decoration-none text-primary fw-semibold">Ilham</a></small>
+    <small class=" d-block">&copy; 2025 UMKM Tanah Tinggi. All Rights Reserved.</small>
+    <small class="">Designed with ❤️ by <a href="#" class="text-decoration-none text-primary fw-semibold">Arif</a></small>
 </footer>
 
 

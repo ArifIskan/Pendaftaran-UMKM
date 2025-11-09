@@ -43,10 +43,9 @@
                                                 <th>Jenis Usaha</th>
                                                 <th>Alamat UMKM</th>
                                                 <th>Kelurahan</th>
-                                                <th>Kecamatan</th>
+                                                {{-- <th>Kecamatan</th>
                                                 <th>Kabupaten</th>
-                                                <th>Provinsi</th>
-
+                                                <th>Provinsi</th> --}}
                                                 <th>Aksi</th>
                                             </tr>
                                         </thead>
@@ -59,9 +58,9 @@
                                                     <td>{{ $umkm->jenis_usaha }}</td>
                                                     <td>{!! $umkm->alamat_umkm !!}</td>
                                                     <td>{{ $umkm->kelurahan }}</td>
-                                                    <td>{{ $umkm->kecamatan }}</td>
+                                                    {{-- <td>{{ $umkm->kecamatan }}</td>
                                                     <td>{{ $umkm->kabupaten }}</td>
-                                                    <td>{{ $umkm->provinsi }}</td>
+                                                    <td>{{ $umkm->provinsi }}</td> --}}
 
                                                     <td>
                                                         <!-- Tombol Edit -->

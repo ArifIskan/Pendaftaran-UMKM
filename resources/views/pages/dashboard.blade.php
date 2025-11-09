@@ -1,6 +1,6 @@
 @extends('layouts.template_default')
 
-@section('title', 'Sepatan UMKM')
+@section('title', 'Tanah Tinggi UMKM')
 @section('dashboard', 'active')
 @section('content')
 <div class="content-wrapper">
@@ -11,7 +11,7 @@
                 <div class="col-sm-6">
                     <h1 class="m-0">Selamat Datang,
                         <span class="btn btn-xs btn-success font-italic">{{ auth()->user()->name }}</span>
-                        di Sepatan UMKM
+                        di Tanah Tinggi UMKM
                     </h1>
                 </div>
                 <div class="col-sm-6">
@@ -100,7 +100,7 @@
             <div class="col-md-8 text-center">
                 <!-- Judul -->
                 <h1 class="font-weight-bold mb-4" style="font-size: 2.5rem; color: #2c3e50;">
-                    Selamat Datang di <span style="color: #28a745;">Sepatan UMKM</span>
+                    Selamat Datang Di <span style="color: #28a745;">Tanah Tinggi UMKM</span>
                 </h1>
 
                 <!-- Logo -->

@@ -20,12 +20,12 @@
           <i class="far fa-user"></i>
         </a>
         <div class="dropdown-menu dropdown-menu-lg dropdown-menu-right">
-          <span class="dropdown-item dropdown-header">Akun Profile</span>
+          <span class="dropdown-item dropdown-header">Akun Profil</span>
           <div class="dropdown-divider">
           </div>
 
           <a href="{{route('profile.index', encrypt(auth()->user()->id))}}" class="dropdown-item">
-            <i class="fas fa-user mr-2"></i> Profile
+            <i class="fas fa-user mr-2"></i> Profil
           </a>
 
           <div class="dropdown-divider"></div>

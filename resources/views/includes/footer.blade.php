@@ -2,7 +2,7 @@
     <strong>Copyright &copy; 2025.</strong>
     All rights reserved.
     <a href="#" class="float-right d-none d-sm-inline-block">
-        <b>Ilham Afandi</b>
+        <b>Remaja Masjid</b>
     </a>
 </footer>
 
